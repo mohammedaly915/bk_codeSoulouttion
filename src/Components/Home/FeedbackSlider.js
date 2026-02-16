@@ -7,22 +7,19 @@ const feedbacks = [
     id: 1,
     name: "DR/Waleed",
     feedback: "Great service! Highly recommended.",
-    image: "https://randomuser.me/api/portraits/men/1.jpg",
-    stars: 5,
+    
   },
   {
     id: 2,
     name: "DR/Helmy",
     feedback: "Amazing experience and very professional team.",
-    image: "https://randomuser.me/api/portraits/men/1.jpg",
-    stars: 5,
+    
   },
   {
     id: 3,
-    name: "DR/Ibrahim Elghandor",
+    name: "DR/Ahmed",
     feedback: "Excellent support and fast response times.",
-    image: "https://randomuser.me/api/portraits/men/3.jpg",
-    stars: 5,
+   
   },
 ];
 
@@ -77,7 +74,7 @@ const ClientFeedback = () => {
 
   // Manual navigation handlers
   const handlePrevious = () => {
-    setIsAutoplay(false);
+    setIsAutoplay(false); 
     setIndex((prevIndex) => (prevIndex - 1 + feedbacks.length) % feedbacks.length);
   };
 
@@ -240,29 +237,7 @@ const ClientFeedback = () => {
                     
                     {/* Feedback Content */}
                     <div className="flex flex-col sm:flex-row gap-6 items-center text-center sm:text-left">
-                      {/* User Image */}
-                      <motion.div
-                        className="relative"
-                        whileHover={{ scale: 1.05 }}
-                      >
-                        <motion.div 
-                          className="absolute inset-0 border-4 border-secondColor/30 rounded-full"
-                          animate={{ 
-                            scale: [1, 1.08, 1],
-                            opacity: [0.5, 0.8, 0.5]
-                          }}
-                          transition={{
-                            duration: 3,
-                            repeat: Infinity,
-                            repeatType: "mirror"
-                          }}
-                        />
-                        <img
-                          src={item.image}
-                          alt={item.name}
-                          className="w-20 h-20 rounded-full object-cover"
-                        />
-                      </motion.div>
+                      
                       
                       <div className="flex-1">
                         

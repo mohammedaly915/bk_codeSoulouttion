@@ -47,7 +47,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8 }}
         >
           Transforming Challenges Into{" "}
-          <span className="block relative bg-gradient-to-r z-7 from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+          <span className="block relative bg-gradient-to-r z-7 from-primeColor-400 to-blue-500 bg-clip-text text-transparent">
             Digital Solutions
           </span>
         </motion.h1>
